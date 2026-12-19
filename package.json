@@ -24,7 +24,7 @@
     "type": "git",
     "url": "https://github.com/rysk-tanaka/postbeam.git"
   },
-  "packageManager": "pnpm@10.34.9",
+  "packageManager": "pnpm@10.34.10",
   "engines": {
     "node": ">=22"
   },
